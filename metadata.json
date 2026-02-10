@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Battleship Command",
+  "description": "A high-fidelity single and local-multiplayer Battleship clone featuring a tactical AI opponent powered by Google Gemini.",
+  "requestFramePermissions": []
+}
