@@ -39,3 +39,18 @@ I gained a deep understanding of WebSocket event-driven architecture. Handling t
 *   **True GenAI Integration:** While the current AI is algorithmic, I plan to integrate the Google Gemini API to provide "Chat" functionality where the enemy AI taunts you or comments on the battle state in real-time based on the game log.
 *   **Fleet Customization:** allowing players to choose different fleet compositions (e.g., more submarines, fewer battleships).
 *   **Spectator Mode:** Allowing others to join a room via ID and watch the battle unfold.
+
+
+Always refactor the codes and use foldering below:
+/functions
+/components
+/services
+/hooks
+/screens
+
+- naming convention for the functions should be <function_name>.tsx and place it to /functions
+- Use/Create global css to all styling
+- Always make sure that this compabitble with mobile and web browser
+- Do not Delete or Remove a feature that is working properly unless it is stated in the prompt
+- if the update need to modify the old function comment them and create a new one and put a note
+- Always create a documentation both code and instructions on how things run so i can debug without asking a prompt
